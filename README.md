@@ -1,16 +1,25 @@
-## Hi there 👋
+## I'm sainticyzo28 👋
 
-<!--
-**sainticyzo28/sainticyzo28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Japan.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>What I do</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- reach me at **@sainticyzo28** on GitHub
+- currently deep in pragmatic development
+- reading docs more than books lately
+- keeps notes about pragmatic development that will never be published
+
+<p align="center">
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sainticyzo28&layout=compact&langs_count=8&hide_border=true&theme=synthwave" alt="Top languages" />
+  <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=sainticyzo28&hide_border=true&theme=minimal" alt="Contribution graph" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sainticyzo28&hide_border=true&theme=synthwave" alt="Commit streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Express-ff7b72?style=for-the-badge&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/TypeScript-ff7b72?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/SQLite-ff7b72?style=for-the-badge&logoColor=white" alt="SQLite" />
+</p>
+
+</details>
+
+<sub>Reach me on GitHub — @sainticyzo28. Say hi if you like.</sub>
